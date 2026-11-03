@@ -14,6 +14,7 @@
 - [RSCE](https://aclanthology.org/2026.knowfm-1.11/): training free context compression via residual stream vectors (ACL KnowFM 2026)
 
 ## projects
+- [hyperfocus](https://tryhyperfocus.com/): context aware productivity tracker and app blocker, running locally in <50mb of ram
 - [launchpilot](https://github.com/LegendaryAKx3/launchpilot): multi-agent GTM workflow for technical projects, Won Backboard.io Best Use & SPUR Innovation @ Hack Canada
 - [pufferfish](https://github.com/Selyss/pufferfish): chess engine with NNUE evaluation, ChessHacks 3rd Overall
 - [goosemarket](https://github.com/LegendaryAKx3/goosemarket): prediction market for UWaterloo with a custom automated market maker
