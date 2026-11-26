@@ -18,3 +18,5 @@
 - [launchpilot](https://github.com/LegendaryAKx3/launchpilot): multi-agent GTM workflow for technical projects, Won Backboard.io Best Use & SPUR Innovation @ Hack Canada
 - [pufferfish](https://github.com/Selyss/pufferfish): chess engine with NNUE evaluation, ChessHacks 3rd Overall
 - [goosemarket](https://github.com/LegendaryAKx3/goosemarket): prediction market for UWaterloo with a custom automated market maker
+
+more about me at [akamel.dev](https://akamel.dev)
